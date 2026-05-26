@@ -9,6 +9,7 @@
     >
         <content>
             <VBox
+                height="100%"
                 width="100%"
                 justifyContent="Center"
                 alignItems="Center"
@@ -25,19 +26,19 @@
                             id="username"
                             type="Text"
                             placeholder="Enter User Name"
-                            class="sapUiMediumMarginBottom"
+                            class="sapUiSmallMarginBottom"
                         />
                         <Label text="Password:" />
                         <Input
                             id="password"
                             type="Password"
                             placeholder="Enter Password"
-                            class="sapUiMediumMarginBottom"
+                            class="sapUiSmallMarginBottom"
                         />
 
                         <Button
                             text = "Login"
-                            class="sapUiMediumMarginBottom"
+                            class="sapUiSmallMarginBottom"
                             width="100%"
                             type="Emphasized"
                             press="onLoginPress"
