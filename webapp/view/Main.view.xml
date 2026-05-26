@@ -1,0 +1,54 @@
+<mvc:View
+    controllerName = "ui5demoapp.controller.Main"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+>
+    <Page id="mainPage" title="Main Page" >
+        <content>
+            <VBox
+                width="100%"
+                justifyContent="Center"
+                alignItems="Center"
+            >
+                <Label text="Welcome to the Main Page!" class="sapUiMediumMarginTop" />
+
+                <Table class="sapUiTinyMarginTop"  items="{/Products}" >
+                    <headerToolbar>
+                        <OverflowToolbar >
+                            <Title text="Products" />
+                        </OverflowToolbar>
+                    </headerToolbar>
+                    <columns>
+                        <Column>
+                            <Text text="CategoryID" />
+                        </Column>
+                        <Column>
+                            <Text text="ProductID" />
+                        </Column>
+                        <Column>
+                            <Text text="ProductName" />
+                        </Column>
+                        <Column >
+                            <Text text="SupplierID" />
+                        </Column>
+                        <Column >
+                            <Text text="UnitPrice" />
+                        </Column>
+                    </columns>
+                    <items>
+                        <ColumnListItem press="onItemPress" >
+                            <cells>
+                                <Text text="{CategoryID}" />
+                                <Text text="{ProductID}" />
+                                <Text text="{ProductName}" />
+                                <Text text="{SupplierID}" />
+                                <Text text="{UnitPrice}" />
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+                </Table>
+            
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

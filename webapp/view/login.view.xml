@@ -1,0 +1,50 @@
+<mvc:View
+    controllerName="ui5demoapp.controller.login"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+>
+    <Page
+        id="page"
+        title="Login Page"
+    >
+        <content>
+            <VBox
+                width="100%"
+                justifyContent="Center"
+                alignItems="Center"
+            >
+                <Panel
+                    width="250px"
+                    headerText="Login"
+                    class="sapUiMediumMargin"
+                >
+                    <VBox
+                    >
+                        <Label text="UserName:" />
+                        <Input
+                            id="username"
+                            type="Text"
+                            placeholder="Enter User Name"
+                            class="sapUiMediumMarginBottom"
+                        />
+                        <Label text="Password:" />
+                        <Input
+                            id="password"
+                            type="Password"
+                            placeholder="Enter Password"
+                            class="sapUiMediumMarginBottom"
+                        />
+
+                        <Button
+                            text = "Login"
+                            class="sapUiMediumMarginBottom"
+                            width="100%"
+                            type="Emphasized"
+                            press="onLoginPress"
+                        />
+                    </VBox>
+                </Panel>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

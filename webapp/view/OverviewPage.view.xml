@@ -1,0 +1,20 @@
+<mvc:View
+    controllerName="ui5demoapp.controller.OverviewPage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+>
+    <Page
+        id="overviewPage"
+        title="Overview Page"
+    >
+        <content>
+            <VBox
+                width="100%"
+                justifyContent="Center"
+                alignItems="Center"
+            >
+                <Label text="Welcome to the Overview Page!" class="sapUiMediumMarginTop" />
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
